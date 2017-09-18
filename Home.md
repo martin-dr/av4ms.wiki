@@ -17,18 +17,19 @@
 * Visualisierung von Lade-/Entladekurven
 
 ### Version X (Brainstorming)
-* Vergleich von Lade-Entladekurven über mehrere Behandlungsvorgänge
+* Vergleich von Lade-Entladekurven über mehrere Behandlungsvorgänge (visuell)
 * Eingabe und Speichern des Akkutyps
 * Eingabe und Speichern des Fabrikats der Akkus
 * Entfernung von Akkus aus Datenbank
-* Assistenzfunktionen, wie folgt:
+* Ertüchtigung des AV4MS-Servers, Daten mehrerer Ladegeräte einzulesen (Einsammeln per TCP von anderen Instanzen), um die Daten mehr als eines Geräts in einer Datenbank konsolidieren zu können.
+* Mehrere Benutzer, Rechtekonzept (fraglich ob notwendig. Evtl. zu Demozwecken Nur-Leserecht)
+* Diverse Assistenzfunktionen:
 * Zusammenstellung von Akkusätzen 
-* Prädiktion der Einsatzbereitschaft von Akkus / Akkusätzen (Selbstentladung)
 * Erinnerung an empfohlene Wiederaufladung / Cycling (abhängig vom Akkutyp)
 * Erkennung abgängiger Akkus
 * Weitere Empfehlungen aufgrund analysierter Daten
-* Ertüchtigung des AV4MS-Servers, Daten mehrerer Ladegeräte einzulesen (Einsammeln per TCP von anderen Instanzen), um die Daten mehr als eines Geräts in einer Datenbank konsolidieren zu können.
-* Mehrere Benutzer, Rechtekonzept (?)
+* Markierung, ob Akku benutzt wurde (nach Einlegen, direkt nach Scan des QR-Codes): Berechnung einer Selbstentladungskurve, da letzter Ladezeitpunkt bekannt war
+* Prädiktion der Einsatzbereitschaft von Akkus / Akkusätzen (aufgrund vorher erkannter Selbstentladung / oder Akkutyp)
 
 ## Einschränkungen
 * Mindestversion von Android ist 5.
