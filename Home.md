@@ -4,35 +4,38 @@
 ## Feature Liste
 ### Version 1
 * Visualisierung aller Batterieladefunktionen, die auch in der AV4MS-Webanwendung sichtbar sind.
-* Nachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von Cloud-Messaging um Polling soweit als möglich zu reduzieren (batteriesparend für das Telefon)
+* Benachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von Cloud-Messaging um Polling soweit wie möglich zu reduzieren (Schonung der Telefonbatterie)
 
 ### Version 2
-* Identifizierung von Batterien
-** Manuelle ID-Eingabe für eingelegte Batterien in App
-** Ergänzung des AV4MS-Webservice um Datenbankfunktion
-** Alternative ID-Eingabe mit Barcode-Leser (Telefonkamera)
+* Identifizierung von Batterien: Zunächst manuelle ID-Eingabe für eingelegte Batterien in App
+* Alternative ID-Eingabe mit Barcode-Leser (Telefonkamera)
+* Ergänzung des AV4MS-Webservice um Datenbankfunktion
 * Aufzeichung der Daten identifizierter Batterien
-** Behandlungsdatum
-** Lade-Entladekurven
-** Andere wichtige Kenndaten
+* Aufzuzeichnende Daten: Behandlungsdatum, Strom-Spannungsdaten über die Zeit der Behandlungsvorgänge
+* Visualisierung von Lade-/Entladekurven
 
 ### Version X (Brainstorming)
-* Weitere Datenbankfunktionen
-** Eingabe Fabrikat der Akkus
-** Akkutyp
-** Entfernen (Verschrotten) von Akkus
+* Vergleich von Lade-Entladekurven über mehrere Behandlungsvorgänge
+* Eingabe und Speichern des Akkutyps
+* Eingabe und Speichern des Fabrikats der Akkus
+* Entfernung von Akkus aus Datenbank
+* Assistenzfunktionen, wie folgt:
 * Zusammenstellung von Akkusätzen 
-** Assistent zum Suchen zusammenpassender Akkus
 * Prädiktion der Einsatzbereitschaft von Akkus / Akkusätzen (Selbstentladung)
-* Erinnerung an notwendige Wiederaufladung / Cycling abhängig vom Akkutyp
+* Erinnerung an empfohlene Wiederaufladung / Cycling (abhängig vom Akkutyp)
+* Erkennung abgängiger Akkus
+* Weitere Empfehlungen
 
 ## Architektur
-* Android-App zur Visualisierung, Benachrichtigung und Dateneingabe (IDs und Barcodes)
-* AV4MS-Dienst als Verbindung zum Akkuladegerät
-* Nutzung des bestehenden AV4MS-Webservice als Back-End für App, für
-** Datenübergabe vom Ladegerät
-** Cloud Messaging Server <https://developers.google.com/cloud-messaging/>
-** Datenbank 
+
+Android-App zur Visualisierung, Benachrichtigung und Dateneingabe (IDs und Barcodes)
+
+AV4MS-Dienst als Verbindung zum Akkuladegerät
+
+Nutzung des bestehenden AV4MS-Webservice als Back-End für App, für
+* Datenübergabe vom Ladegerät
+* Cloud Messaging Server <https://developers.google.com/cloud-messaging/>
+* Datenbank 
 
 ## Links
 * AV4MS Python Package (Raspi, Debian-deb): <http://av4ms.fahrner.name/>
