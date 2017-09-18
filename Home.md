@@ -2,29 +2,29 @@
 
 
 ## Feature Liste
-* Version 1
-** Visualisierung aller Batterieladefunktionen, die auch in der AV4MS-Webanwendung sichtbar sind.
-** Nachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von Cloud-Messaging um Polling soweit als möglich zu reduzieren (batteriesparend für das Telefon)
+### Version 1
+* Visualisierung aller Batterieladefunktionen, die auch in der AV4MS-Webanwendung sichtbar sind.
+* Nachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von Cloud-Messaging um Polling soweit als möglich zu reduzieren (batteriesparend für das Telefon)
 
-* Version 2
-** Identifizierung von Batterien
-*** Manuelle ID-Eingabe für eingelegte Batterien in App
-*** Ergänzung des AV4MS-Webservice um Datenbankfunktion
-*** Alternative ID-Eingabe mit Barcode-Leser (Telefonkamera)
-** Aufzeichung der Daten identifizierter Batterien
-*** Behandlungsdatum
-*** Lade-Entladekurven
-*** Wichtige Kenndaten
+### Version 2
+* Identifizierung von Batterien
+** Manuelle ID-Eingabe für eingelegte Batterien in App
+** Ergänzung des AV4MS-Webservice um Datenbankfunktion
+** Alternative ID-Eingabe mit Barcode-Leser (Telefonkamera)
+* Aufzeichung der Daten identifizierter Batterien
+** Behandlungsdatum
+** Lade-Entladekurven
+** Andere wichtige Kenndaten
 
-* Version X (Brainstorming)
-** Weitere Datenbankfunktionen
-*** Eingabe Fabrikat der Akkus
-*** Akkutyp
-*** Entfernen (Verschrotten) von Akkus
-** Zusammenstellung von Akkusätzen 
-*** Assistent zum Suchen zusammenpassender Akkus
-** Prädiktion der Einsatzbereitschaft von Akkus / Akkusätzen (Selbstentladung)
-** Erinnerung an notwendige Wiederaufladung / Cycling abhängig vom Akkutyp
+### Version X (Brainstorming)
+* Weitere Datenbankfunktionen
+** Eingabe Fabrikat der Akkus
+** Akkutyp
+** Entfernen (Verschrotten) von Akkus
+* Zusammenstellung von Akkusätzen 
+** Assistent zum Suchen zusammenpassender Akkus
+* Prädiktion der Einsatzbereitschaft von Akkus / Akkusätzen (Selbstentladung)
+* Erinnerung an notwendige Wiederaufladung / Cycling abhängig vom Akkutyp
 
 ## Architektur
 * Android-App zur Visualisierung, Benachrichtigung und Dateneingabe (IDs und Barcodes)
