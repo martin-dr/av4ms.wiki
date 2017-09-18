@@ -1,7 +1,7 @@
 # AV4MS
 
 
-## Feature Liste
+## Featureliste
 ### Version 1
 * Visualisierung aller Batterieladefunktionen, die auch in der AV4MS-Webanwendung sichtbar sind.
 * Benachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von Cloud-Messaging um Polling soweit wie möglich zu reduzieren (Schonung der Telefonbatterie)
@@ -24,7 +24,8 @@
 * Prädiktion der Einsatzbereitschaft von Akkus / Akkusätzen (Selbstentladung)
 * Erinnerung an empfohlene Wiederaufladung / Cycling (abhängig vom Akkutyp)
 * Erkennung abgängiger Akkus
-* Weitere Empfehlungen
+* Weitere Empfehlungen aufgrund analysierter Daten
+* Ertüchtigung des AV4MS-Servers, Daten mehrerer Ladegeräte einzulesen (Einsammeln per TCP von anderen Instanzen), um die Daten vieler Ladegeräte in einer Datenbank konsolidieren zu können.
 
 ## Architektur
 
