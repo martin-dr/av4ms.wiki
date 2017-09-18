@@ -32,7 +32,7 @@ Android-App zur Visualisierung, Benachrichtigung und Dateneingabe (IDs und Barco
 
 AV4MS-Dienst als Verbindung zum Akkuladegerät
 
-Nutzung des bestehenden AV4MS-Webservice als Back-End für App, für
+Nutzung des bestehenden AV4MS-Webservice als Back-End der App, für
 * Datenübergabe vom Ladegerät
 * Cloud Messaging Server <https://developers.google.com/cloud-messaging/>
 * Datenbank 
