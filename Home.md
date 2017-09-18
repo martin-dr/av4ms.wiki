@@ -10,7 +10,7 @@
 
 ### Version 2
 * Identifizierung von Batterien: Zunächst manuelle ID-Eingabe für eingelegte Batterien in App
-* Alternative ID-Eingabe mit Barcode-Leser (Telefonkamera)
+* Alternative ID-Eingabe mit QR-Code/Barcode-Leser (Telefonkamera)
 * Ergänzung des AV4MS-Webservice um Datenbankfunktion
 * Aufzeichung der Daten identifizierter Batterien
 * Aufzuzeichnende Daten: Behandlungsdatum, Strom-Spannungsdaten über die Zeit der Behandlungsvorgänge
