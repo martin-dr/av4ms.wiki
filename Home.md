@@ -5,6 +5,8 @@
 ### Version 1
 * Visualisierung aller Batterieladefunktionen, die auch in der AV4MS-Webanwendung sichtbar sind.
 * Benachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von Cloud-Messaging um Polling soweit wie möglich zu reduzieren (Schonung der Telefonbatterie)
+* Mehrsprachigkeit 
+* Benutzerauthentifizierung, SSL-Verbindung bei entsprechender Serverkonfiguration und Freigabe 
 
 ### Version 2
 * Identifizierung von Batterien: Zunächst manuelle ID-Eingabe für eingelegte Batterien in App
@@ -26,17 +28,25 @@
 * Erkennung abgängiger Akkus
 * Weitere Empfehlungen aufgrund analysierter Daten
 * Ertüchtigung des AV4MS-Servers, Daten mehrerer Ladegeräte einzulesen (Einsammeln per TCP von anderen Instanzen), um die Daten vieler Ladegeräte in einer Datenbank konsolidieren zu können.
+* Mehrere Benutzer, Rechtekonzept (?)
+
+## Einschränkungen
+* Mindestversion von Android ist 5.
+* Derzeit nicht geplant ist eine Unterstützung des iPhones. Durch die mehrheitliche Verlagerung der Programmlogik in das Back-End ist eine App hierfür jedoch nicht sehr schwierig zu entwickeln.
+* Lokalisierung zunächst nur für Deutsch und Englisch
 
 ## Architektur
 
-Android-App zur Visualisierung, Benachrichtigung und Dateneingabe (IDs und Barcodes)
-
-AV4MS-Dienst als Verbindung zum Akkuladegerät
+Dreischichtige Architektur:
+* App als Front-End mit minimaler Logik zur Visualisierung, Dateneingabe und Anwenderbenachrichtigung
+* Verbindung der App mit Webservice, auf dem der Großteil der Geschäftslogik läuft (Erweiterung vorhandener AV4MS-Python-Webservice)
+* Datenbank (SQLite) und Ladegerät
 
 Nutzung des bestehenden AV4MS-Webservice als Back-End der App, für
 * Datenübergabe vom Ladegerät
 * Cloud Messaging Server <https://developers.google.com/cloud-messaging/>
 * Datenbank 
+
 
 ## Links
 * AV4MS Python Package (Raspi, Debian-deb): <http://av4ms.fahrner.name/>
