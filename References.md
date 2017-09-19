@@ -1,9 +1,16 @@
 # Resources
 **Architecture:**
+
+Model:
 * <https://github.com/googlesamples/android-architecture>
 * <http://www.vogella.com/tutorials/AndroidArchitecture/article.html>
 * <https://code.tutsplus.com/tutorials/an-introduction-to-model-view-presenter-on-android--cms-26162>
 * <https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter>
+* <https://dl.google.com/googleio/2010/android-developing-RESTful-android-apps.pdf>
+* <https://stackoverflow.com/a/3197456>
+
+
+
 
 **Vector Drawables:**
 * Guide: <https://developer.android.com/guide/topics/graphics/vector-drawable-resources.html>
