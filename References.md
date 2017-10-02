@@ -11,4 +11,11 @@ Android:
 * SVG-Designer: <https://shapeshifter.design/>
 
 
-** Other:**
+**Other:**
+
+Model:
+* <https://stackoverflow.com/q/3197335>
+* <https://dl.google.com/googleio/2010/android-developing-RESTful-android-apps.pdf>
+* <https://drive.google.com/file/d/0B2dn_3573C3RdlVpU2JBWXdSb3c/edit>
+* <https://stackoverflow.com/a/3197456>
+
