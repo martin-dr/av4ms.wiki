@@ -3,7 +3,9 @@
 
 Architecture:
 * Software Architecture this project is based upon: <https://hackernoon.com/d3fd553b3e21>
-* Activity-Lifecycle: <https://stackoverflow.com/a/36340059>
+* Lifecycle: <https://stackoverflow.com/a/36340059>
+* Fragment-Lifecycle: <https://developer.android.com/guide/components/fragments.html#Lifecycle>
+* 
 
 Vector Drawables:
 * Guide: <https://developer.android.com/guide/topics/graphics/vector-drawable-resources.html>
