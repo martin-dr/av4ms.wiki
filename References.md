@@ -6,6 +6,7 @@ Architecture:
 * Lifecycle: <https://stackoverflow.com/a/36340059>
 * Fragment-Lifecycle: <https://developer.android.com/guide/components/fragments.html#Lifecycle>
 * Activity-Lifecycle: <https://developer.android.com/guide/components/activities/activity-lifecycle.html>
+* Activity-Fragment-Communication: <https://developer.android.com/training/basics/fragments/communicating.html>
 
 Vector Drawables:
 * Guide: <https://developer.android.com/guide/topics/graphics/vector-drawable-resources.html>
