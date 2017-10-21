@@ -4,8 +4,8 @@
 ## Featureliste
 ### Version 1
 * Visualisierung aller Akkuladerdaten die auch in der AV4MS-Webanwendung sichtbar sind.
-* Benachrichtigung über abgeschlossene Ladevorgänge. Dabei Nutzung von XMPP.
-* Anmerkung: Firebase Cloud-Messaging wurde ursprünglich anstatt XMPP in Betracht gezogen. Das Ziel eines möglichst geringen Aufwandes zur Einrichtung stand dem jedoch entgegen. Denn jeder Anwender mit AV4ms-Python Server hätte zunächst ein Firebase-Konto (ehemals Google-Cloud-Messaging) einrichten müssen.
+* Benachrichtigung über abgeschlossene Ladevorgänge.
+* Anmerkung: Firebase Cloud-Messaging wurde ursprünglich für Benachrichtigungwn in Betracht gezogen. Das Ziel eines möglichst geringen Aufwandes zur Einrichtung stand dem jedoch entgegen. Denn jeder Anwender mit AV4ms-Python Server hätte zunächst ein Firebase-Konto (ehemals Google-Cloud-Messaging) einrichten müssen.
 * Mehrsprachigkeit 
 * Benutzerauthentifizierung, SSL-Verbindung bei entsprechender Serverkonfiguration und Freigabe 
 
