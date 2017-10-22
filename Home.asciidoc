@@ -9,6 +9,8 @@
 * Mehrsprachigkeit 
 * Benutzerauthentifizierung, SSL-Verbindung bei entsprechender Serverkonfiguration und Freigabe 
 
+*  AV4ms Android-App 1: https://youtu.be/svh-Q8DeymY
+
 ### Version 2
 * Identifizierung von Batterien: Zunächst manuelle ID-Eingabe für eingelegte Batterien in App
 * Alternative ID-Eingabe mit QR-Code/Barcode-Leser (Telefonkamera)
